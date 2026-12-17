@@ -206,6 +206,8 @@ _Note: Svelto.ECS has a ton of allocating run-time checks in debug, so if you wa
 ## If you decide to use Svelto.ECS
 Svelto.ECS is an Open Source Project provided as it is, no support is guaranteed other than the help given on the Svelto Discord channel. Issues will be fixed when possible. If you decide to adopt Svelto.ECS, it's assumed you are willing to partecipate to the development of the product if necessary.
 
+**Professional consulting:** If you need hands-on help with game performance, ECS architecture or codebase improvements, I also offer [game optimization and code review services for indie developers and studios](https://www.sebaslab.com/indie-game-optimisation/). Community support remains available through the channels below.
+
 ## Official Examples (A.K.A. where is the documentation?)
 Documentation is costly to mantain so check the highly documented and simple mini-examples. Please study them all regardless the platform you intend to use Svelto with.
 
